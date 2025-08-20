@@ -1,5 +1,5 @@
 const calculator = document.querySelector('.calculator'); 
-const jey = calculator.querySelector('.calculator-keys'); 
+const keys = calculator.querySelector('.calculator-keys'); 
 const display = document.querySelector('.calculator-screen');
 
 let firstValue = null; 
